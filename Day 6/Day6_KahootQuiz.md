@@ -62,39 +62,40 @@
     b) The spread of the residuals.  
     c) The proportion of the variance in the dependent variable that is predictable from the independent variable(s).  
     d) The intercept of the regression line.
-13. According to Bayes' Theorem, P(A|B) is equal to:  
-    a) P(B|A) \* P(A)  
-    b) P(B|A) \* P(A) / P(B)  
-    c) P(A) \* P(B)  
-    d) P(A) / P(B)
-14. Which statistical error occurs when you incorrectly reject a true null hypothesis?  
+13. Which statistical error occurs when you incorrectly reject a true null hypothesis?  
     a) Type II error  
     b) Type I error  
     c) Standard error  
     d) Measurement error
-15. What is the purpose of a confidence interval?  
+14. What is the purpose of a confidence interval?  
     a) To give a single-point estimate of a population parameter.  
     b) To define a range within which a population parameter is likely to fall, with a certain level of confidence.  
     c) To prove that a hypothesis is absolutely true.  
     d) To measure the correlation between two variables.
+15. Which probability distribution is most appropriate for modeling the number of successful detections of an astronomical signal across 100 independent observations, assuming the probability of detection remains constant for each observation?**
+a) Gaussian distribution
+b) Poisson distribution
+c) Binomial distribution
+d) Beta distribution
+
+
 
 ## **Solution Key**
 
 #### **Multiple Choice Answers**
 
-- b) The probability of event A occurring.
-- c) A variable whose value is a numerical outcome of a random phenomenon.
-- b) PMF gives probability for exact values, PDF for intervals.
-- c) P(A) \* P(B)
-- b) The average value of the outcomes weighted by their probabilities.
-- c) Entropy
-- c) Ordinal qualitative data
-- c) Median
-- c) The variables tend to increase or decrease together.
-- b) The hypothesis that there is no effect or no difference.
-- b) It provides strong evidence to reject the null hypothesis.
-- c) The proportion of the variance in the dependent variable that is predictable from the independent variable(s).
-- b) P(B|A) \* P(A) / P(B)
-- b) Type I error
-- b) To define a range within which a population parameter is likely to fall, with a certain level of confidence.
-
+1. b) The probability of event A occurring.
+2. c) A variable whose value is a numerical outcome of a random phenomenon.
+3. b) PMF gives probability for exact values, PDF for intervals.
+4. c) P(A) \* P(B)
+5. b) The average value of the outcomes weighted by their probabilities.
+6. c) Entropy
+7. c) Ordinal qualitative data
+8. c) Median
+9. c) The variables tend to increase or decrease together.
+10. b) The hypothesis that there is no effect or no difference.
+11. b) It provides strong evidence to reject the null hypothesis.
+12. c) The proportion of the variance in the dependent variable that is predictable from the independent variable(s).
+13. b) Type I error
+14. b) To define a range within which a population parameter is likely to fall, with a certain level of confidence.
+15. c) Binomial distribution

@@ -408,4 +408,4 @@ applications, including galaxy classification, stellar event
 detection, climate projections, and medical diagnostics.
 
 Students are not expected to understand the internal architecture
-or parameters of
+or parameters of machine learning models at this stage.
